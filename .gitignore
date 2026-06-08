@@ -1,0 +1,38 @@
+# Python environment folders
+.venv/
+venv/
+env/
+__pypackages__/
+
+# Environment variables and virtualenv config
+.env
+.env.*
+*.env
+pyvenv.cfg
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Data folders that should not be tracked
+data/raw/
+data/clean/
