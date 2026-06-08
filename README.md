@@ -1,6 +1,9 @@
 # Scoring Analítico
 
-Un proyecto de scoring y detección de riesgo para proveedores basado en datos de órdenes de compra.
+Un proyecto de scoring y detección de riesgo para proveedores basado en datos de órdenes de compra. Dashboard en Power BI con R.
+
+<img width="1918" height="1080" alt="image" src="https://github.com/user-attachments/assets/83a38577-d118-4db8-b387-9ac202e30d2f" />
+
 
 ## Descripción general
 
